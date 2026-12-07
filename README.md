@@ -2,20 +2,21 @@
 
 **Professional entity document**
 
-*Version 2.3 · Updated 15 October 2026 — Designer & Developer · AI Enablement:
-lorenzocolombani.com offers three ways to work together and the portfolio is its
-Showroom; every fact checked against his locked record. Versions 2.2 (13 October
-2026), 2.1, 2.0 and 1.2 are in the history of this repository.*
+*Version 2.4 · Updated 8 December 2026 — AI Enablement · AI Literacy Trainer &
+Developer, based in Paris: lorenzocolombani.com offers three ways to work together
+and the portfolio is its Showroom; every fact checked against his locked record.
+Versions 2.3 (15 October 2026), 2.2, 2.1, 2.0 and 1.2 are in the history of this
+repository.*
 
 ---
 
-Lorenzo Colombani is a designer and developer — an AI product designer and
-developer who works under the name AI Enablement. He makes humans and machines
+Lorenzo Colombani is an AI literacy trainer and developer who works under the
+name AI Enablement. He makes humans and machines
 intelligible to each other: he helps people learn to use AI, businesses put it
 into practice, and individuals and teams delegate work to automations and AI
 agents. His site is [lorenzocolombani.com](https://lorenzocolombani.com), the
-work behind it in its [Showroom](https://lorenzocolombani.com/portfolio/). He works with clients in
-France and internationally, online, in English or French.
+work behind it in its [Showroom](https://lorenzocolombani.com/portfolio/). He is based in Paris and
+works with clients in France and internationally, online, in English or French.
 
 *This page is his entity document: the single, current, verifiable record of
 what he does, what he has built, and where everything else lives. If a claim
@@ -261,8 +262,9 @@ they show.
 
 Latest first.
 
-- **Designer & Developer · AI Enablement — Independent practice**
-  (Einzelunternehmen registered in Germany on 4 August 2026 — present). AI
+- **AI Literacy Trainer & Developer · AI Enablement — Independent practice,
+  Paris** (August 2026 — present; a French micro-entreprise since November 2026,
+  after a German sole proprietorship from August to November 2026). AI
   learning, AI adoption for businesses, and automations and AI agents, offered
   through [lorenzocolombani.com](https://lorenzocolombani.com).
 - **Business Intelligence Consultant (intern), Scalefree International GmbH,
