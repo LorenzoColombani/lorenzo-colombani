@@ -263,8 +263,7 @@ they show.
 Latest first.
 
 - **AI Literacy Trainer & Developer · AI Enablement — Independent practice,
-  Paris** (August 2026 — present; a French micro-entreprise since November 2026,
-  after a German sole proprietorship from August to November 2026). AI
+  Paris** (August 2026 — present). AI
   learning, AI adoption for businesses, and automations and AI agents, offered
   through [lorenzocolombani.com](https://lorenzocolombani.com).
 - **Business Intelligence Consultant (intern), Scalefree International GmbH,
