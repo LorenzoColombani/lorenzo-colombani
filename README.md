@@ -2,21 +2,26 @@
 
 **Professional entity document**
 
-*Version 2.4 · Updated 8 December 2026 — AI Enablement · AI Literacy Trainer &
-Developer, based in Paris: lorenzocolombani.com offers three ways to work together
-and the portfolio is its Showroom; every fact checked against his locked record.
-Versions 2.3 (15 October 2026), 2.2, 2.1, 2.0 and 1.2 are in the history of this
-repository.*
+*Version 2.5 · Updated 18 December 2026 — Creative Technologist, based in Paris:
+lorenzocolombani.com shows what he can help with (training, films and websites,
+AI coaching and tools, negotiation), his portfolio and his CV; every fact checked
+against his locked record. Versions 2.4 (8 December 2026), 2.3 (15 October 2026),
+2.2, 2.1, 2.0 and 1.2 are in the history of this repository.*
 
 ---
 
-Lorenzo Colombani is an AI literacy trainer and developer who works under the
-name AI Enablement. He makes humans and machines
-intelligible to each other: he helps people learn to use AI, businesses put it
-into practice, and individuals and teams delegate work to automations and AI
-agents. His site is [lorenzocolombani.com](https://lorenzocolombani.com), the
-work behind it in its [Showroom](https://lorenzocolombani.com/portfolio/). He is based in Paris and
-works with clients in France and internationally, online, in English or French.
+Lorenzo Colombani is a Creative Technologist: someone who combines creative
+thinking with technical know-how to imagine, design and build new products,
+tools and experiences. He teaches negotiation and AI, designs workshops and
+makes films and interactive websites. He draws on law, philosophy, psychology,
+negotiation and dispute resolution, and combines that background with
+technology, storytelling and art direction to create things that help people
+understand, learn and work differently. His site is
+[lorenzocolombani.com](https://lorenzocolombani.com), with the work in its
+[portfolio](https://lorenzocolombani.com/portfolio/) and the dates on his
+[CV](https://lorenzocolombani.com/cv.html). He is based in Paris and available
+for employment and independent projects, in France and internationally, online,
+in English or French.
 
 *This page is his entity document: the single, current, verifiable record of
 what he does, what he has built, and where everything else lives. If a claim
@@ -26,50 +31,47 @@ here matters to you, it links to something you can check.*
 
 ## What he does
 
-**AI Enablement — three paths.**
+**Four things he can help with.**
 
-- **Learn to use AI.** For people new to AI, or who tried it without getting
-  much from it: where it can help, how to get past disappointing answers, what
-  to trust and what to check. They leave with a setup they understand and the
-  skills to keep going on their own.
-- **AI for businesses.** A clear direction, practical skills and shared rules
-  for using AI in everyday work: a plan for the business, hands-on team
-  training and support putting it into practice.
-- **Automation and AI agents.** Automations and AI assistants built and tested
-  on the client's own tasks, with clear rules for what can run on its own and
-  what needs approval, a clear handover and follow-up.
+- **Training.** He designs courses, workshops and learning games, and can lead
+  the sessions or train a client's instructors to run them.
+- **Films and websites.** He explains complex ideas through films, interactive
+  websites and presentations, and builds demos so people can try a product.
+- **AI coaching and tools.** He teaches people to use AI at work, one-to-one and
+  in teams, and builds custom tools to automate repetitive tasks.
+- **Negotiation.** He coaches individuals and groups on negotiation strategy,
+  for a business deal or a workplace dispute.
 
-Every engagement follows the same method: the client's stated needs, then a
-diagnosis and proposal, the agreed implementation, and follow-ups one and three
-months later. There is no online checkout; work is agreed directly.
+Work is agreed directly. It starts from what the client is trying to achieve;
+working out how to get there is part of the job.
 
 How the software gets made: he designs the product and makes the technical
 calls — architecture, stack, interactions — then directs AI coding tools that
 build to his spec. He reviews and tests everything that ships.
 
-His founding rule, and the epigraph of the portfolio: *every method I use ships
-as a working tool — if it can't be used without me in the room, I haven't
-finished it.*
+His founding rule: *every method I use ships as a working tool — if it can't be
+used without me in the room, I haven't finished it.*
 
-## Background — why the products handle rules, incentives and trust
+## Background — what he draws on
 
 Background in learning design (Chief Learning Officer at MCR Groupe until
-2022), French law (CAPA, the French bar's professional aptitude certificate;
+2022: 50 courses designed, 100 instructors trained), French law (CAPA, the French bar's professional aptitude certificate;
 LL.M. from Penn as a Fulbright Scholar), court mediation (listed mediator at
 the Paris Court of Appeal) and negotiation (one of two Senior Instructors of
 Stuart Diamond's *Getting More* method, globally). Earlier: philosophy of
 science at the Sorbonne, research and writing. That background explains the
 work; it is not the product. Detail and witnesses: [Credentials](#credentials--verify-them-yourself)
-and [Roles](#roles) below, and the
-[Background page](https://lorenzocolombani.com/background/).
+and [Roles](#roles) below, and his
+[CV](https://lorenzocolombani.com/cv.html).
 
 ## Areas of expertise
 
-AI product design and development · learning systems and instructional design
-· interactive web experiences · AI governance and the EU AI Act · AI adoption
-for organizations · negotiation (Getting More method) · court mediation ·
-gamification implemented as software · evaluation discipline for AI systems ·
-Data Vault 2.1 · GDPR and the Digital Markets Act · bilingual delivery (EN/FR)
+Training and learning design · films and interactive web experiences · art
+direction · AI coaching and custom AI tools · AI product design and development
+· negotiation (Getting More method) · court mediation · AI governance and the
+EU AI Act · AI adoption for organizations · gamification implemented as software
+· evaluation discipline for AI systems · Data Vault 2.1 · GDPR and the Digital
+Markets Act · bilingual delivery (EN/FR)
 
 ## Selected work
 
@@ -248,24 +250,23 @@ they show.
 | LL.M., University of Pennsylvania Carey Law School (2019 — **Fulbright Scholar**, Dean's Scholarship, Penn Wharton Innovation Fund Award) | [Fulbright France activity reports (PDF)](https://fulbright-france.org/sites/default/files/documents/activity_reports_2021_2020_2019.pdf) · [Fulbright Commission page](https://fulbright-france.org/en/node/627) |
 | Master's, Sciences Po Paris — *droit économique* (2016, cum laude) | [Cairn author record](https://shs.cairn.info/publications-de-Lorenzo-Colombani--679338?lang=fr) |
 | MPhil, Université Paris-Sorbonne — Philosophy of Science (2014) | [Cairn author record](https://shs.cairn.info/publications-de-Lorenzo-Colombani--679338?lang=fr) |
-| CAPA — French bar professional aptitude certificate, EFB (2018) | [Background page](https://lorenzocolombani.com/background/) |
+| CAPA — French bar professional aptitude certificate, EFB (2018) | [CV, education and qualifications](https://lorenzocolombani.com/cv.html) |
 | Mediator, Paris Court of Appeal — civil & commercial lists (2024–2026) | [Official directory, ANNUMED May 2026 (PDF)](https://www.cours-appel.justice.fr/sites/default/files/2026-05/ANNUMED%20MAJ%2015%20mai%202026.pdf) |
 | Senior Instructor, Getting More — one of two globally | [Getting More instructors](https://gettingmore.com/instructors) |
-| Certified Data Vault 2.1 Practitioner (CDVP2.1), Scalefree — certificate ID 187069835, valid to 2 July 2029 | Certificate on file; [Background page](https://lorenzocolombani.com/background/) |
+| Certified Data Vault 2.1 Practitioner (CDVP2.1), Scalefree — certificate ID 187069835, valid to 2 July 2029 | Certificate on file; [CV, education and qualifications](https://lorenzocolombani.com/cv.html) |
 | Data Warehouse — The Ultimate Guide (2026) | [Udemy certificate](https://ude.my/UC-56a87968-c70a-4cb6-b9ac-cf6da507b69e) |
 | Complete SQL & Databases Bootcamp, 24.5h (2026) | [Udemy certificate](https://ude.my/UC-b636472b-37d9-43b8-b93e-89ada71ffd0e) |
 | PSM I, Scrum.org (2023) | [Credly badge](https://www.credly.com/badges/50e64bce-a6e4-4c1c-885e-f79fc7b32d56) |
 | PSPO I, Scrum.org (2023) | [Credly badge](https://www.credly.com/badges/50cc14e3-8a5c-4988-a827-8ef312b24f96) |
-| Total Leadership©, Wharton (2018–19) · Psychoanalytic Diagnostics & EI Communication, IMPP (2018) | [Background page](https://lorenzocolombani.com/background/) |
+| Total Leadership©, Wharton (2018–19) · Psychoanalytic Diagnostics & EI Communication, IMPP (2018) | IMPP: named on his [LinkedIn](https://www.linkedin.com/in/locolombani/details/experience/) mediator entry. Total Leadership: no public page at present (the site's Background page was retired in December 2026) |
 
 ## Roles
 
 Latest first.
 
-- **AI Literacy Trainer & Developer · AI Enablement — Independent practice,
-  Paris** (August 2026 — present). AI
-  learning, AI adoption for businesses, and automations and AI agents, offered
-  through [lorenzocolombani.com](https://lorenzocolombani.com).
+- **Creative Technologist — Independent practice, Paris** (August 2026 —
+  present). Training, films and websites, AI coaching and tools, and
+  negotiation, offered through [lorenzocolombani.com](https://lorenzocolombani.com).
 - **Business Intelligence Consultant (intern), Scalefree International GmbH,
   Hanover** (June–August 2026) — a three-month internship at a Data Vault
   consultancy: source systems into the enterprise data warehouse on Google
@@ -288,8 +289,8 @@ Latest first.
 - **Learning Designer → Chief Learning Officer, MCR Groupe** (2019–2022) —
   needs analysis into tailored programs and tools; curricula, scenarios, role
   plays, assessments, facilitator materials; facilitation and delivery
-  operations for negotiation and leadership programs, 50+ training sessions,
-  client teams from SMEs to CAC 40 groups; led the learning function and
+  operations for negotiation and leadership programs; 50 courses designed and
+  100 instructors trained; client teams from SMEs to CAC 40 groups; led the learning function and
   knowledge systems as CLO; built the firm's negotiation practice with
   Christophe Caupenne, former head negotiator of the RAID.
 - **Co-founder & CEO, ThinkH+** (2015–2019) — the first think tank on
@@ -312,8 +313,11 @@ Latest first.
   L'Oréal went on to commit €100,000 in patronage (mécénat) to ThinkH+.
 - **94.4% less time on one automation task** — the Qualiopi certification
   workflow at MCR Groupe, automated; that task, not the job.
-- Learning-design delivery at MCR: 50+ training sessions; client teams from
-  SMEs to CAC 40 groups, including **Deloitte** and **HEC Paris**.
+- Learning design at MCR Groupe: 50 courses designed, 100 instructors trained;
+  client teams from SMEs to CAC 40 groups, including **Deloitte** and **HEC
+  Paris**.
+- 600 students and professionals trained in total, across ESCP, GEMA, Groupe
+  IGS and his professional training programmes.
 - Named testimonial from **TotalEnergies** (Arnaud Roger, IT Business Analyst
   & Trading Operations) — [makeworkingfun.com](https://www.makeworkingfun.com/home)
   — one of **six public client recommendations** ([all on LinkedIn](https://www.linkedin.com/in/locolombani/details/recommendations/))
@@ -367,8 +371,8 @@ more than one surface has one source.
 |---|---|
 | **Entity document** | github.com/LorenzoColombani/lorenzo-colombani *(this page)* |
 | **GitHub front door** | [github.com/LorenzoColombani](https://github.com/LorenzoColombani) |
-| **Site** | [lorenzocolombani.com](https://lorenzocolombani.com) — AI Enablement: three ways to work together |
-| **Showroom** | [lorenzocolombani.com/portfolio](https://lorenzocolombani.com/portfolio/) — the work behind it |
+| **Site** | [lorenzocolombani.com](https://lorenzocolombani.com) — Creative Technologist: training, films and websites, AI coaching and tools, negotiation |
+| **Portfolio** | [lorenzocolombani.com/portfolio](https://lorenzocolombani.com/portfolio/) — the work · [CV](https://lorenzocolombani.com/cv.html) |
 | **Work archive (2022–2026)** | [makeworkingfun.com](https://www.makeworkingfun.com) |
 | **Writing** | [medium.com/@lorenzocolombani](https://medium.com/@lorenzocolombani) |
 | **Video** | [youtube.com/@LorenzoColombani](https://www.youtube.com/@LorenzoColombani) |
